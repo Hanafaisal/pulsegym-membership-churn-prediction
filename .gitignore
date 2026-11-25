@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# Generated data
+data/processed/
+data/features/
+
+# Models
+models/*
+
+# Temporary files
+*.log
+.DS_Store
+
+# IDE
+.vscode/
