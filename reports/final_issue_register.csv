@@ -1,0 +1,15 @@
+Issue ID,Issue,Affected Records,Final Status,Cleaning Decision
+DQ01,Missing gender values,93.0,Retained by Design,Gender cannot be reliably inferred.
+DQ02,Missing home distance,65.0,Resolved,Imputed using median (3.7 km).
+DQ03,Inconsistent is_student values,,Resolved,Normalized values to yes/no.
+DQ04,Inconsistent membership plan values,,Resolved,Standardized plan categories.
+DQ05,Mixed membership date formats,0.0,Resolved,All membership dates parsed successfully.
+DQ06,Missing and negative attendance durations,8021.0,Resolved,"Negative values converted to missing, then imputed by activity median."
+DQ07,Exact attendance duplicates,4514.0,Resolved,Removed exact duplicate rows.
+DQ08,Mixed attendance check-in formats,0.0,Resolved,All non-null check-in dates parsed successfully.
+DQ09,Missing payment amounts,69.0,Partially Resolved,67 paid amounts imputed; 2 failed payment amounts retained as missing.
+DQ10,Exact payment duplicates,81.0,Resolved,Removed exact duplicate rows.
+DQ11,Duplicate payment IDs,81.0,Resolved,No duplicate payment IDs remain.
+DQ12,Multiple payments per membership,491.0,Retained by Design,Preserved multiple payment attempts; not assumed to be duplicates.
+DQ13,Mixed payment date formats,0.0,Resolved,All non-null payment dates parsed successfully.
+DQ14,Scoring date format inconsistencies,0.0,Resolved,All scoring dates parsed successfully.
